@@ -1,0 +1,12 @@
+Pillow>=10.0
+pillow-heif>=0.15
+
+# pillow-heif adds support for converting iPhone/iPad photos (.HEIC/.HEIF)
+# so they can be watermarked like any other photo. Without it, HEIC photos
+# are skipped during batch runs.
+#
+# To install everything this app needs, open a terminal in this folder and run:
+#   pip install -r requirements.txt
+#
+# You can also just click "Install HEIC Support" inside the app itself -
+# no terminal needed.

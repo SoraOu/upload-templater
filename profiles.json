@@ -1,0 +1,19 @@
+{
+  "profiles": {
+    "municipal_nutrition_office": {
+      "name": "Municipal Nutrition Office",
+      "orientations": [
+        "landscape",
+        "portrait"
+      ]
+    },
+    "sb": {
+      "name": "SB",
+      "orientations": [
+        "landscape",
+        "portrait"
+      ]
+    }
+  },
+  "last_used": "municipal_nutrition_office"
+}
